@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ali Haider | Full Stack Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-[#0f172a] text-gray-200 scroll-smooth font-sans">
+
+<nav class="fixed w-full z-50 bg-[#0f172a]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <img src="profile.jpg.jpeg" alt="Ali Haider" class="w-12 h-12 rounded-full border-2 border-blue-500 object-cover">
+        <div class="space-x-8 hidden md:flex">
+            <a href="#services" class="hover:text-blue-500 transition font-medium">Services</a>
+            <a href="#projects" class="hover:text-blue-500 transition font-medium">Projects</a>
+            <a href="#contact" class="hover:text-blue-500 transition font-medium">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20">
+    <div class="max-w-4xl text-center">
+        <div class="mb-10 flex justify-center">
+            <div class="relative group">
+                <img src="profile.jpg.jpeg" 
+                     alt="Ali Haider" 
+                     class="w-44 h-44 md:w-56 md:h-56 rounded-full border-4 border-blue-600 shadow-[0_0_50px_rgba(37,99,235,0.3)] object-cover"
+                     onerror="this.src='https://ui-avatars.com/api/?name=Ali+Haider&background=2563eb&color=fff&size=512'">
+                <div class="absolute bottom-4 right-4 bg-green-500 w-6 h-6 rounded-full border-4 border-[#0f172a] animate-pulse"></div>
+            </div>
+        </div>
+        
+        <h2 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight text-white leading-tight">
+            Building <span class="text-blue-500">Digital</span> Experiences
+        </h2>
+        <p class="text-lg md:text-xl mb-12 text-gray-400 max-w-2xl mx-auto">
+            Hi, I'm <span class="text-white font-semibold">Ali Haider</span>. I specialize in building high-performance ERP systems and scalable web applications.
+        </p>
+        
+        <div class="flex justify-center space-x-8 mb-14 text-3xl">
+            <a href="https://www.facebook.com/share/1Aqv66ieS9/" target="_blank" class="text-gray-400 hover:text-blue-600 transition transform hover:-translate-y-1"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.fiverr.com/s/dDxZwo8" target="_blank" class="text-gray-400 hover:text-green-500 transition transform hover:-translate-y-1"><i class="fas fa-bolt"></i></a>
+            <a href="https://github.com/alihaider195" target="_blank" class="text-gray-400 hover:text-white transition transform hover:-translate-y-1"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/iamalihaider06/" target="_blank" class="text-gray-400 hover:text-pink-500 transition transform hover:-translate-y-1"><i class="fab fa-instagram"></i></a>
+        </div>
+
+        <a href="#contact" class="bg-blue-600 text-white px-12 py-4 rounded-full font-bold shadow-lg hover:bg-blue-500 transition-all transform hover:scale-105 active:scale-95">
+            Let's Build Something
+        </a>
+    </div>
+</section>
+
+<section id="services" class="py-32 bg-[#111b2e]">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-4 text-white">My Expertise</h2>
+        <div class="w-20 h-1.5 bg-blue-600 mx-auto mb-20 rounded-full"></div>
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="p-10 rounded-[2rem] bg-slate-800/40 border border-white/5 hover:border-blue-500 transition duration-500 group">
+                <i class="fas fa-terminal text-4xl text-blue-500 mb-8"></i>
+                <h3 class="text-xl font-bold mb-4 text-white">Full Stack Dev</h3>
+                <p class="text-gray-400 leading-relaxed">End-to-end development of custom ERPs and CMS systems.</p>
+            </div>
+            <div class="p-10 rounded-[2rem] bg-slate-800/40 border border-white/5 hover:border-blue-500 transition duration-500 group">
+                <i class="fas fa-search-dollar text-4xl text-blue-500 mb-8"></i>
+                <h3 class="text-xl font-bold mb-4">SEO Mastery</h3>
+                <p class="text-gray-400 leading-relaxed">Strategic optimization to rank your website on Google's first page.</p>
+            </div>
+            <div class="p-10 rounded-[2rem] bg-slate-800/40 border border-white/5 hover:border-blue-500 transition duration-500 group">
+                <i class="fas fa-layer-group text-4xl text-blue-500 mb-8"></i>
+                <h3 class="text-xl font-bold mb-4">UI/UX Design</h3>
+                <p class="text-gray-400 leading-relaxed">Modern, responsive interfaces that work on any device.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="py-32">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold mb-20 text-center text-white italic">Showcase</h2>
+        <div class="grid md:grid-cols-3 gap-10">
+            <a href="https://erp-project-1fro.vercel.app/" target="_blank" class="block">
+                <div class="bg-slate-800/50 rounded-3xl overflow-hidden group border border-white/5 shadow-2xl transition duration-500">
+                    <div class="overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-2 text-white">Bakery Elite ERP</h3>
+                        <p class="text-gray-400 text-sm">Integrated POS & Inventory System.</p>
+                    </div>
+                </div>
+            </a>
+            <div class="bg-slate-800/50 rounded-3xl overflow-hidden group border border-white/5 transition duration-500">
+                <div class="overflow-hidden h-56">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-bold text-xl mb-2 text-white">Corporate Portal</h3>
+                    <p class="text-gray-400 text-sm">Fintech management platform.</p>
+                </div>
+            </div>
+            <div class="bg-slate-800/50 rounded-3xl overflow-hidden group border border-white/5 transition duration-500">
+                <div class="overflow-hidden h-56">
+                    <img src="data.analytics.jpg.png" alt="Data Analytics" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                         onerror="this.src='https://images.unsplash.com/photo-1551288049-bbbda536339a?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-bold text-xl mb-2 text-white">Data Analytics Hub</h3>
+                    <p class="text-gray-400 text-sm">Real-time metrics & business insights.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-32 bg-[#111b2e]">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-16 text-white">Get In Touch</h2>
+        <form action="mailto:alihaiderjappa06@gmail.com" method="post" enctype="text/plain" class="space-y-6">
+            <input type="text" placeholder="Name" required class="w-full px-8 py-5 rounded-2xl bg-slate-900/50 border border-white/10 text-white focus:border-blue-500 outline-none transition">
+            <input type="email" placeholder="Email" required class="w-full px-8 py-5 rounded-2xl bg-slate-900/50 border border-white/10 text-white focus:border-blue-500 outline-none transition">
+            <textarea rows="5" placeholder="Project details..." required class="w-full px-8 py-5 rounded-2xl bg-slate-900/50 border border-white/10 text-white focus:border-blue-500 outline-none transition"></textarea>
+            <button class="w-full bg-blue-600 text-white py-5 rounded-2xl font-bold hover:bg-blue-500 shadow-xl transition transform active:scale-95">Shoot Message</button>
+        </form>
+    </div>
+</section>
+
+<footer class="py-12 text-center border-t border-white/5 text-gray-500">
+    <p>© 2026 Ali Haider | Full Stack Developer</p>
+</footer>
+
+<a href="https://wa.me/923476727153" target="_blank" class="fixed bottom-10 right-10 bg-green-500 text-white p-5 rounded-full shadow-2xl hover:scale-110 transition duration-300 z-50">
+   <i class="fab fa-whatsapp text-4xl"></i>
+</a>
+
+</body>
+</html>
