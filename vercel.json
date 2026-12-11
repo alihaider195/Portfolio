@@ -1,0 +1,12 @@
+{
+  "trailingSlash": false,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/services", "destination": "/services/index.html" },
+    { "source": "/projects", "destination": "/projects/index.html" },
+    { "source": "/technologies", "destination": "/technologies/index.html" },
+    { "source": "/contact", "destination": "/contact/index.html" }
+  ]
+}
